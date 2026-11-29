@@ -1,6 +1,6 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-11-28 19:04:07
+ Generated on: 2026-11-29 19:29:41
 =========================================================================================
 
     symbol    close return_3m          trend   volume
