@@ -1,14 +1,10 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-01 00:16:47
+ Generated on: 2026-12-02 09:18:50
 =========================================================================================
 
-    symbol    close return_3m          trend   volume
-MOTILALOFS 1,222.15   +17.71% Strong Bullish  1846338
-       MCX 3,900.00   +17.05% Strong Bullish  3013321
-   HCLTECH 1,424.10    +8.21% Strong Bullish  3646381
-     WIPRO   192.10    +6.16% Strong Bullish 18710401
- HINDPETRO   386.00    +6.04% Strong Bullish  5740807
-HINDUNILVR 2,117.20    +5.31% Strong Bullish  2326338
-   COFORGE 2,071.00    +2.80% Strong Bullish  4777153
+  symbol     close return_3m          trend  volume
+FORCEMOT 22,635.00   +28.97% Strong Bullish  180594
+ DRREDDY  1,361.00   +17.68% Strong Bullish 2614724
+TVSMOTOR  4,409.30    +4.98% Strong Bullish  947969
 =========================================================================================
