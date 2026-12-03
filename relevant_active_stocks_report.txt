@@ -1,10 +1,17 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-02 09:18:50
+ Generated on: 2026-12-03 13:42:30
 =========================================================================================
 
-  symbol     close return_3m          trend  volume
-FORCEMOT 22,635.00   +28.97% Strong Bullish  180594
- DRREDDY  1,361.00   +17.68% Strong Bullish 2614724
-TVSMOTOR  4,409.30    +4.98% Strong Bullish  947969
+    symbol     close return_3m          trend   volume
+  FORCEMOT 22,920.00   +31.34% Strong Bullish   183838
+   DRREDDY  1,405.00   +21.65% Strong Bullish  2537859
+AUROPHARMA  1,878.40   +14.73% Strong Bullish  1945866
+ MAXHEALTH  1,110.00   +11.57% Strong Bullish  3760349
+BHARTIARTL  2,053.90    +9.89% Strong Bullish  8363959
+     CIPLA  1,464.00    +4.97% Strong Bullish  4544525
+  RELIANCE  1,335.70    +2.55% Strong Bullish 25822957
+FEDERALBNK    349.00    +1.28% Strong Bullish 11350851
+       SRF  2,630.00    +1.22% Strong Bullish   474546
+    RADICO  4,585.00    +0.57% Strong Bullish   513197
 =========================================================================================
