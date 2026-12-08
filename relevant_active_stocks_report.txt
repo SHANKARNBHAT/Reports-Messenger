@@ -1,23 +1,20 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-08 00:41:02
+ Generated on: 2026-12-08 22:33:48
 =========================================================================================
 
     symbol    close return_3m          trend   volume
- KOTAKBANK   529.95   +25.14% Strong Bullish 21994409
-BANKBARODA   289.00   +19.82% Strong Bullish 25976931
-   DRREDDY 1,383.60   +19.64% Strong Bullish  1959516
-  AXISBANK 1,443.00   +15.08% Strong Bullish 12956996
-    MARICO   929.75   +12.11% Strong Bullish  2338467
-HINDUNILVR 2,207.00   +11.75% Strong Bullish  3149237
-     WIPRO   195.49   +10.39% Strong Bullish 13644738
-       TCS 2,546.00    +9.01% Strong Bullish  3788761
-   HCLTECH 1,438.80    +8.06% Strong Bullish  5107889
-     CANBK   131.47    +4.09% Strong Bullish 43538808
-     CIPLA 1,470.00    +4.05% Strong Bullish  2271504
-    RADICO 4,599.60    +2.76% Strong Bullish   415248
-HEROMOTOCO 5,413.00    +2.13% Strong Bullish   898538
-IDFCFIRSTB    86.50    +1.66% Strong Bullish 63830240
-FEDERALBNK   355.90    +0.72% Strong Bullish 11870370
-BAJFINANCE 1,060.50    +0.44% Strong Bullish 10326512
+LAURUSLABS 2,752.00   +47.64% Strong Bullish  4048098
+   DRREDDY 1,437.00   +24.25% Strong Bullish  5166961
+       TCS 2,664.60   +14.09% Strong Bullish  6417949
+   HCLTECH 1,512.00   +13.56% Strong Bullish  6567702
+     WIPRO   200.90   +13.45% Strong Bullish 21456416
+HINDUNILVR 2,227.90   +12.81% Strong Bullish  2691660
+ TATAELXSI 4,071.00   +12.80% Strong Bullish  3382710
+PERSISTENT 6,401.00   +12.50% Strong Bullish   941805
+      INFY 1,221.90    +7.18% Strong Bullish 15200229
+   SBILIFE 1,832.00    +6.52% Strong Bullish  1400164
+     CIPLA 1,488.00    +5.32% Strong Bullish  2580079
+HEROMOTOCO 5,415.00    +2.17% Strong Bullish  1116409
+  RELIANCE 1,339.00    +1.97% Strong Bullish 18515939
 =========================================================================================
