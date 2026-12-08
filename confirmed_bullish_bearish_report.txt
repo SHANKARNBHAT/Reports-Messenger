@@ -1,54 +1,55 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-06 19:28:29
+ Generated on: 2026-12-08 00:41:02
 =========================================
 
     symbol confirmed_trend
   DIVISLAB  Strong Bullish
 LAURUSLABS  Strong Bullish
   FORCEMOT  Strong Bullish
-       MCX  Strong Bullish
        PNB  Strong Bullish
+       MCX  Strong Bullish
  KOTAKBANK  Strong Bullish
   INDHOTEL  Strong Bullish
-MOTILALOFS  Strong Bullish
   HDFCBANK  Strong Bullish
+MOTILALOFS  Strong Bullish
 BANKBARODA  Strong Bullish
    DRREDDY  Strong Bullish
  ICICIBANK  Strong Bullish
 AUROPHARMA  Strong Bullish
-       ITC  Strong Bullish
   AXISBANK  Strong Bullish
-HINDUNILVR  Strong Bullish
+       ITC  Strong Bullish
     MARICO  Strong Bullish
+HINDUNILVR  Strong Bullish
     INDIGO  Strong Bullish
-     WIPRO  Strong Bullish
-       TCS  Strong Bullish
-      SBIN  Strong Bullish
-   HCLTECH  Strong Bullish
 TATACONSUM  Strong Bullish
+     WIPRO  Strong Bullish
+      SBIN  Strong Bullish
 BHARTIARTL  Strong Bullish
  MAXHEALTH  Strong Bullish
+       TCS  Strong Bullish
 PERSISTENT  Strong Bullish
+   HCLTECH  Strong Bullish
    COFORGE  Strong Bullish
-       M&M  Strong Bullish
 APOLLOHOSP  Strong Bullish
    SBILIFE  Strong Bullish
-    360ONE  Strong Bullish
-     CIPLA  Strong Bullish
- EICHERMOT  Strong Bullish
-    MARUTI  Strong Bullish
+       M&M  Strong Bullish
  HINDPETRO  Strong Bullish
-     CANBK  Strong Bullish
+    MARUTI  Strong Bullish
+ EICHERMOT  Strong Bullish
   TVSMOTOR  Strong Bullish
-      INFY  Strong Bullish
-FEDERALBNK  Strong Bullish
-  RELIANCE  Strong Bullish
+     CANBK  Strong Bullish
+     CIPLA  Strong Bullish
       NHPC  Strong Bullish
-HEROMOTOCO  Strong Bullish
-TORNTPHARM  Strong Bullish
-      BHEL  Strong Bullish
-BAJFINANCE  Strong Bullish
+    360ONE  Strong Bullish
     RADICO  Strong Bullish
+      INFY  Strong Bullish
+      BHEL  Strong Bullish
+  RELIANCE  Strong Bullish
+HEROMOTOCO  Strong Bullish
+IDFCFIRSTB  Strong Bullish
+ DELHIVERY  Strong Bullish
+FEDERALBNK  Strong Bullish
+BAJFINANCE  Strong Bullish
        SRF  Strong Bullish
 =========================================
