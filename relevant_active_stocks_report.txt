@@ -1,20 +1,23 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-08 22:33:48
+ Generated on: 2026-12-10 01:40:09
 =========================================================================================
 
-    symbol    close return_3m          trend   volume
-LAURUSLABS 2,752.00   +47.64% Strong Bullish  4048098
-   DRREDDY 1,437.00   +24.25% Strong Bullish  5166961
-       TCS 2,664.60   +14.09% Strong Bullish  6417949
-   HCLTECH 1,512.00   +13.56% Strong Bullish  6567702
-     WIPRO   200.90   +13.45% Strong Bullish 21456416
-HINDUNILVR 2,227.90   +12.81% Strong Bullish  2691660
- TATAELXSI 4,071.00   +12.80% Strong Bullish  3382710
-PERSISTENT 6,401.00   +12.50% Strong Bullish   941805
-      INFY 1,221.90    +7.18% Strong Bullish 15200229
-   SBILIFE 1,832.00    +6.52% Strong Bullish  1400164
-     CIPLA 1,488.00    +5.32% Strong Bullish  2580079
-HEROMOTOCO 5,415.00    +2.17% Strong Bullish  1116409
-  RELIANCE 1,339.00    +1.97% Strong Bullish 18515939
+    symbol     close return_3m          trend   volume
+  FORCEMOT 24,190.00   +37.83% Strong Bullish   380242
+   DRREDDY  1,446.80   +25.10% Strong Bullish  2648940
+   HCLTECH  1,555.00   +16.79% Strong Bullish  6168913
+ ICICIBANK  1,666.50   +15.89% Strong Bullish 16452848
+     WIPRO    202.36   +14.27% Strong Bullish 12656209
+       TCS  2,667.10   +14.19% Strong Bullish  3949184
+HINDUNILVR  2,253.30   +14.09% Strong Bullish  3171158
+ TATAELXSI  3,927.00    +8.81% Strong Bullish  1149444
+ HINDPETRO    388.00    +8.08% Strong Bullish  5525348
+      INFY  1,228.90    +7.80% Strong Bullish 22316496
+    RADICO  4,718.00    +5.40% Strong Bullish   478071
+     CANBK    132.96    +5.27% Strong Bullish 32783331
+HEROMOTOCO  5,575.00    +5.19% Strong Bullish  1304413
+       SRF  2,722.40    +5.03% Strong Bullish  1239538
+BAJFINANCE  1,080.50    +2.33% Strong Bullish  9006931
+  RELIANCE  1,327.10    +1.07% Strong Bullish 23141171
 =========================================================================================

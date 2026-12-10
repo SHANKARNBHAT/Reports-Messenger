@@ -1,57 +1,58 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-08 22:33:48
+ Generated on: 2026-12-10 01:40:09
 =========================================
 
     symbol confirmed_trend
 LAURUSLABS  Strong Bullish
+  FORCEMOT  Strong Bullish
   DIVISLAB  Strong Bullish
        PNB  Strong Bullish
-  FORCEMOT  Strong Bullish
-  INDHOTEL  Strong Bullish
-   DRREDDY  Strong Bullish
-  HDFCBANK  Strong Bullish
        MCX  Strong Bullish
+   DRREDDY  Strong Bullish
+  INDHOTEL  Strong Bullish
+  HDFCBANK  Strong Bullish
  KOTAKBANK  Strong Bullish
 BANKBARODA  Strong Bullish
 MOTILALOFS  Strong Bullish
-AUROPHARMA  Strong Bullish
-  AXISBANK  Strong Bullish
+   HCLTECH  Strong Bullish
  ICICIBANK  Strong Bullish
    COFORGE  Strong Bullish
-       ITC  Strong Bullish
-       TCS  Strong Bullish
-   HCLTECH  Strong Bullish
-    MARICO  Strong Bullish
+AUROPHARMA  Strong Bullish
      WIPRO  Strong Bullish
-HINDUNILVR  Strong Bullish
- TATAELXSI  Strong Bullish
-PERSISTENT  Strong Bullish
+       TCS  Strong Bullish
 TATACONSUM  Strong Bullish
+HINDUNILVR  Strong Bullish
+  AXISBANK  Strong Bullish
+    MARICO  Strong Bullish
+       ITC  Strong Bullish
     INDIGO  Strong Bullish
+PERSISTENT  Strong Bullish
+   ICICIGI  Strong Bullish
       SBIN  Strong Bullish
-BHARTIARTL  Strong Bullish
   HDFCLIFE  Strong Bullish
- MAXHEALTH  Strong Bullish
-APOLLOHOSP  Strong Bullish
-      INFY  Strong Bullish
-   SBILIFE  Strong Bullish
+BHARTIARTL  Strong Bullish
+ TATAELXSI  Strong Bullish
  HINDPETRO  Strong Bullish
-     CANBK  Strong Bullish
-    MARUTI  Strong Bullish
+ MAXHEALTH  Strong Bullish
+      INFY  Strong Bullish
+APOLLOHOSP  Strong Bullish
+ EICHERMOT  Strong Bullish
        M&M  Strong Bullish
      CIPLA  Strong Bullish
- EICHERMOT  Strong Bullish
-      NHPC  Strong Bullish
+    MARUTI  Strong Bullish
+   SBILIFE  Strong Bullish
     360ONE  Strong Bullish
-  TVSMOTOR  Strong Bullish
     RADICO  Strong Bullish
-BAJFINANCE  Strong Bullish
+     CANBK  Strong Bullish
+      NHPC  Strong Bullish
 HEROMOTOCO  Strong Bullish
+       SRF  Strong Bullish
+  TVSMOTOR  Strong Bullish
+BAJFINANCE  Strong Bullish
  DELHIVERY  Strong Bullish
-  RELIANCE  Strong Bullish
       BHEL  Strong Bullish
 FEDERALBNK  Strong Bullish
-       SRF  Strong Bullish
+  RELIANCE  Strong Bullish
   UNITDSPR  Strong Bullish
 =========================================
