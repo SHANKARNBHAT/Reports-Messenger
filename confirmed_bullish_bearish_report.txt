@@ -1,6 +1,6 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-10 01:40:09
+ Generated on: 2026-12-11 04:37:09
 =========================================
 
     symbol confirmed_trend
@@ -9,50 +9,35 @@ LAURUSLABS  Strong Bullish
   DIVISLAB  Strong Bullish
        PNB  Strong Bullish
        MCX  Strong Bullish
-   DRREDDY  Strong Bullish
   INDHOTEL  Strong Bullish
-  HDFCBANK  Strong Bullish
- KOTAKBANK  Strong Bullish
-BANKBARODA  Strong Bullish
 MOTILALOFS  Strong Bullish
+   DRREDDY  Strong Bullish
+BANKBARODA  Strong Bullish
+ KOTAKBANK  Strong Bullish
+  HDFCBANK  Strong Bullish
    HCLTECH  Strong Bullish
  ICICIBANK  Strong Bullish
-   COFORGE  Strong Bullish
-AUROPHARMA  Strong Bullish
-     WIPRO  Strong Bullish
        TCS  Strong Bullish
-TATACONSUM  Strong Bullish
-HINDUNILVR  Strong Bullish
-  AXISBANK  Strong Bullish
-    MARICO  Strong Bullish
        ITC  Strong Bullish
+    MARICO  Strong Bullish
     INDIGO  Strong Bullish
-PERSISTENT  Strong Bullish
-   ICICIGI  Strong Bullish
-      SBIN  Strong Bullish
-  HDFCLIFE  Strong Bullish
-BHARTIARTL  Strong Bullish
+   COFORGE  Strong Bullish
+  AXISBANK  Strong Bullish
+     WIPRO  Strong Bullish
+TATACONSUM  Strong Bullish
  TATAELXSI  Strong Bullish
- HINDPETRO  Strong Bullish
- MAXHEALTH  Strong Bullish
-      INFY  Strong Bullish
-APOLLOHOSP  Strong Bullish
- EICHERMOT  Strong Bullish
+      SBIN  Strong Bullish
        M&M  Strong Bullish
-     CIPLA  Strong Bullish
-    MARUTI  Strong Bullish
-   SBILIFE  Strong Bullish
-    360ONE  Strong Bullish
-    RADICO  Strong Bullish
+ EICHERMOT  Strong Bullish
+ MAXHEALTH  Strong Bullish
+ HINDPETRO  Strong Bullish
+BHARTIARTL  Strong Bullish
+      INFY  Strong Bullish
      CANBK  Strong Bullish
-      NHPC  Strong Bullish
-HEROMOTOCO  Strong Bullish
-       SRF  Strong Bullish
+    MARUTI  Strong Bullish
   TVSMOTOR  Strong Bullish
-BAJFINANCE  Strong Bullish
- DELHIVERY  Strong Bullish
-      BHEL  Strong Bullish
-FEDERALBNK  Strong Bullish
-  RELIANCE  Strong Bullish
-  UNITDSPR  Strong Bullish
+HEROMOTOCO  Strong Bullish
+    RADICO  Strong Bullish
+ SUNPHARMA  Strong Bullish
+    BIOCON  Strong Bullish
 =========================================

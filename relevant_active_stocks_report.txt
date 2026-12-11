@@ -1,23 +1,8 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-10 01:40:09
+ Generated on: 2026-12-11 04:37:09
 =========================================================================================
 
-    symbol     close return_3m          trend   volume
-  FORCEMOT 24,190.00   +37.83% Strong Bullish   380242
-   DRREDDY  1,446.80   +25.10% Strong Bullish  2648940
-   HCLTECH  1,555.00   +16.79% Strong Bullish  6168913
- ICICIBANK  1,666.50   +15.89% Strong Bullish 16452848
-     WIPRO    202.36   +14.27% Strong Bullish 12656209
-       TCS  2,667.10   +14.19% Strong Bullish  3949184
-HINDUNILVR  2,253.30   +14.09% Strong Bullish  3171158
- TATAELXSI  3,927.00    +8.81% Strong Bullish  1149444
- HINDPETRO    388.00    +8.08% Strong Bullish  5525348
-      INFY  1,228.90    +7.80% Strong Bullish 22316496
-    RADICO  4,718.00    +5.40% Strong Bullish   478071
-     CANBK    132.96    +5.27% Strong Bullish 32783331
-HEROMOTOCO  5,575.00    +5.19% Strong Bullish  1304413
-       SRF  2,722.40    +5.03% Strong Bullish  1239538
-BAJFINANCE  1,080.50    +2.33% Strong Bullish  9006931
-  RELIANCE  1,327.10    +1.07% Strong Bullish 23141171
+No overlapping stocks found between Active Stocks and Strong Trend filters.
+
 =========================================================================================
