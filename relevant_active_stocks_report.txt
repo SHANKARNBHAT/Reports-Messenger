@@ -1,20 +1,12 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-14 02:36:17
+ Generated on: 2026-12-15 08:51:59
 =========================================================================================
 
-    symbol     close return_3m          trend   volume
-  FORCEMOT 24,620.00   +41.09% Strong Bullish   165095
-   DRREDDY  1,367.80   +18.42% Strong Bullish  2850235
-    INDIGO  5,820.00   +16.87% Strong Bullish  1243133
-  AXISBANK  1,467.50   +15.82% Strong Bullish  8952219
-    MARICO    952.80   +15.16% Strong Bullish  2165947
- TATAELXSI  3,915.00    +9.36% Strong Bullish   787313
- HINDPETRO    393.50    +8.90% Strong Bullish  7969168
-  TVSMOTOR  4,480.00    +6.67% Strong Bullish   969298
-      INFY  1,204.00    +6.52% Strong Bullish 17554732
-    BIOCON    406.80    +1.19% Strong Bullish  4285909
-      NHPC     77.06    +0.80% Strong Bullish 11739697
-      BHEL    433.75    +0.45% Strong Bullish  9318945
-FEDERALBNK    345.90    +0.38% Strong Bullish 14821001
+   symbol    close return_3m          trend  volume
+ HDFCLIFE   611.10   +14.55% Strong Bullish 3831157
+HINDPETRO   396.05    +9.60% Strong Bullish 4455281
+SUNPHARMA 2,024.30    +5.65% Strong Bullish 2556810
+   BIOCON   417.00    +3.73% Strong Bullish 4698694
+DELHIVERY   480.05    +3.38% Strong Bullish 4364765
 =========================================================================================
