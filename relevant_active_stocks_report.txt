@@ -1,12 +1,8 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-15 08:51:59
+ Generated on: 2026-12-16 05:10:28
 =========================================================================================
 
-   symbol    close return_3m          trend  volume
- HDFCLIFE   611.10   +14.55% Strong Bullish 3831157
-HINDPETRO   396.05    +9.60% Strong Bullish 4455281
-SUNPHARMA 2,024.30    +5.65% Strong Bullish 2556810
-   BIOCON   417.00    +3.73% Strong Bullish 4698694
-DELHIVERY   480.05    +3.38% Strong Bullish 4364765
+No overlapping stocks found between Active Stocks and Strong Trend filters.
+
 =========================================================================================

@@ -1,56 +1,40 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-15 08:51:59
+ Generated on: 2026-12-16 05:10:28
 =========================================
 
     symbol confirmed_trend
 LAURUSLABS  Strong Bullish
-  FORCEMOT  Strong Bullish
   DIVISLAB  Strong Bullish
-MOTILALOFS  Strong Bullish
        MCX  Strong Bullish
-       PNB  Strong Bullish
   INDHOTEL  Strong Bullish
-  HDFCBANK  Strong Bullish
-BANKBARODA  Strong Bullish
  KOTAKBANK  Strong Bullish
-   DRREDDY  Strong Bullish
-   HCLTECH  Strong Bullish
- ICICIBANK  Strong Bullish
+  HDFCBANK  Strong Bullish
+       PNB  Strong Bullish
+BANKBARODA  Strong Bullish
 AUROPHARMA  Strong Bullish
-    INDIGO  Strong Bullish
+ ICICIBANK  Strong Bullish
   AXISBANK  Strong Bullish
    COFORGE  Strong Bullish
-    MARICO  Strong Bullish
-       TCS  Strong Bullish
-  HDFCLIFE  Strong Bullish
        ITC  Strong Bullish
-TATACONSUM  Strong Bullish
-PERSISTENT  Strong Bullish
+  HDFCLIFE  Strong Bullish
+   HCLTECH  Strong Bullish
+       TCS  Strong Bullish
        M&M  Strong Bullish
-     WIPRO  Strong Bullish
 HINDUNILVR  Strong Bullish
- EICHERMOT  Strong Bullish
+PERSISTENT  Strong Bullish
 APOLLOHOSP  Strong Bullish
- MAXHEALTH  Strong Bullish
-    360ONE  Strong Bullish
- HINDPETRO  Strong Bullish
-      SBIN  Strong Bullish
+ EICHERMOT  Strong Bullish
      CIPLA  Strong Bullish
+ HINDPETRO  Strong Bullish
+     WIPRO  Strong Bullish
 BHARTIARTL  Strong Bullish
-  TVSMOTOR  Strong Bullish
-    MARUTI  Strong Bullish
-   SBILIFE  Strong Bullish
+      SBIN  Strong Bullish
  SUNPHARMA  Strong Bullish
-TORNTPHARM  Strong Bullish
-BAJFINANCE  Strong Bullish
-      INFY  Strong Bullish
-    BIOCON  Strong Bullish
-     CANBK  Strong Bullish
+    MARUTI  Strong Bullish
+  TVSMOTOR  Strong Bullish
+      BHEL  Strong Bullish
  DELHIVERY  Strong Bullish
        SRF  Strong Bullish
 FEDERALBNK  Strong Bullish
-INDUSTOWER  Strong Bearish
-HEROMOTOCO  Strong Bullish
-      BHEL  Strong Bullish
 =========================================
