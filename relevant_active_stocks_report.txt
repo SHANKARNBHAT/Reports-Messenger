@@ -1,18 +1,18 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-16 20:23:46
+ Generated on: 2026-12-17 17:17:55
 =========================================================================================
 
-    symbol    close return_3m          trend  volume
-MOTILALOFS 1,304.80   +28.22% Strong Bullish 1451090
-       MCX 3,963.00   +20.60% Strong Bullish 2818701
-  HDFCLIFE   609.30   +14.32% Strong Bullish 4465701
- HINDPETRO   394.45    +9.87% Strong Bullish 5328263
-APOLLOHOSP 9,576.50    +9.83% Strong Bullish  509191
-BHARTIARTL 2,021.20    +8.50% Strong Bullish 6209892
-    360ONE 1,268.00    +7.34% Strong Bullish  995096
- SUNPHARMA 2,042.60    +5.74% Strong Bullish 3788839
-    BIOCON   421.00    +4.99% Strong Bullish 8314773
- DELHIVERY   477.00    +4.88% Strong Bullish 5550486
-INDUSTOWER   381.15    +0.57% Strong Bearish 3161693
+    symbol     close return_3m          trend   volume
+  FORCEMOT 25,190.00   +44.35% Strong Bullish   157869
+       MCX  4,053.00   +27.85% Strong Bullish  2445417
+MOTILALOFS  1,286.70   +27.04% Strong Bullish  2806709
+  INDHOTEL    892.30   +21.90% Strong Bullish  5542236
+       ITC    304.40   +15.74% Strong Bullish 22285696
+    INDIGO  5,710.00   +14.66% Strong Bullish   841769
+    360ONE  1,263.00    +9.35% Strong Bullish   825112
+ SUNPHARMA  2,075.00    +8.30% Strong Bullish  3105367
+    BIOCON    430.00    +6.97% Strong Bullish  5171363
+   SBILIFE  1,812.50    +5.69% Strong Bullish  1122984
+      BHEL    455.70    +5.53% Strong Bullish 11680749
 =========================================================================================
