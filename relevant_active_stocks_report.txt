@@ -1,27 +1,27 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-20 16:17:31
+ Generated on: 2026-12-21 20:23:40
 =========================================================================================
 
     symbol    close return_3m          trend   volume
-       MCX 4,140.50   +30.61% Strong Bullish  3159818
-BANKBARODA   303.00   +26.02% Strong Bullish 17001851
-AUROPHARMA 1,929.40   +17.84% Strong Bullish  1262373
-    MARICO   972.00   +17.48% Strong Bullish  2550053
-       ITC   305.00   +15.97% Strong Bullish 22828162
-     CIPLA 1,589.50   +13.97% Strong Bullish  4638622
- SUNPHARMA 2,170.80   +13.30% Strong Bullish  8564430
-    INDIGO 5,582.00   +12.09% Strong Bullish  1900210
-  AXISBANK 1,405.40   +10.92% Strong Bullish  7846008
-       TCS 2,540.00   +10.06% Strong Bullish  4418554
-    360ONE 1,265.00    +9.52% Strong Bullish  2130682
- HINDPETRO   393.00    +8.76% Strong Bullish  6571293
-      SBIN 1,112.00    +8.66% Strong Bullish 13244651
-    BIOCON   435.00    +8.21% Strong Bullish 11434239
-BHARTIARTL 2,002.40    +7.14% Strong Bullish 16147158
-     LUPIN 2,285.00    +6.02% Strong Bullish  1831491
-BAJFINANCE 1,088.00    +3.72% Strong Bullish  9315018
+       MCX 4,140.50   +26.00% Strong Bullish  3159818
+BANKBARODA   303.00   +25.62% Strong Bullish 17001851
+    MARICO   972.00   +17.20% Strong Bullish  2550053
+AUROPHARMA 1,929.40   +17.06% Strong Bullish  1262373
+       ITC   305.00   +14.53% Strong Bullish 22828162
+     CIPLA 1,589.50   +12.51% Strong Bullish  4638622
+ SUNPHARMA 2,170.80   +12.38% Strong Bullish  8564430
+  AXISBANK 1,405.40   +12.08% Strong Bullish  7846008
+    INDIGO 5,582.00   +11.20% Strong Bullish  1900210
+ HINDPETRO   393.00    +9.47% Strong Bullish  6571293
+      SBIN 1,112.00    +8.92% Strong Bullish 13244651
+       TCS 2,540.00    +8.75% Strong Bullish  4418554
+    BIOCON   435.00    +8.48% Strong Bullish 11434239
+BHARTIARTL 2,002.40    +7.49% Strong Bullish 16147158
+    360ONE 1,265.00    +7.09% Strong Bullish  2130682
+     LUPIN 2,285.00    +6.13% Strong Bullish  1831491
+ DELHIVERY   472.70    +3.94% Strong Bullish  4820551
+INDUSINDBK 1,015.45    +3.83% Strong Bullish  6082152
   TVSMOTOR 4,350.30    +3.58% Strong Bullish  1029377
- DELHIVERY   472.70    +1.80% Strong Bullish  4820551
-INDUSINDBK 1,015.45    +1.06% Strong Bullish  6082152
+BAJFINANCE 1,088.00    +3.04% Strong Bullish  9315018
 =========================================================================================
