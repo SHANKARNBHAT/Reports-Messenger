@@ -1,27 +1,16 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-21 20:23:40
+ Generated on: 2026-12-22 18:09:01
 =========================================================================================
 
-    symbol    close return_3m          trend   volume
-       MCX 4,140.50   +26.00% Strong Bullish  3159818
-BANKBARODA   303.00   +25.62% Strong Bullish 17001851
-    MARICO   972.00   +17.20% Strong Bullish  2550053
-AUROPHARMA 1,929.40   +17.06% Strong Bullish  1262373
-       ITC   305.00   +14.53% Strong Bullish 22828162
-     CIPLA 1,589.50   +12.51% Strong Bullish  4638622
- SUNPHARMA 2,170.80   +12.38% Strong Bullish  8564430
-  AXISBANK 1,405.40   +12.08% Strong Bullish  7846008
-    INDIGO 5,582.00   +11.20% Strong Bullish  1900210
- HINDPETRO   393.00    +9.47% Strong Bullish  6571293
-      SBIN 1,112.00    +8.92% Strong Bullish 13244651
-       TCS 2,540.00    +8.75% Strong Bullish  4418554
-    BIOCON   435.00    +8.48% Strong Bullish 11434239
-BHARTIARTL 2,002.40    +7.49% Strong Bullish 16147158
-    360ONE 1,265.00    +7.09% Strong Bullish  2130682
-     LUPIN 2,285.00    +6.13% Strong Bullish  1831491
- DELHIVERY   472.70    +3.94% Strong Bullish  4820551
-INDUSINDBK 1,015.45    +3.83% Strong Bullish  6082152
-  TVSMOTOR 4,350.30    +3.58% Strong Bullish  1029377
-BAJFINANCE 1,088.00    +3.04% Strong Bullish  9315018
+    symbol     close return_3m          trend   volume
+LAURUSLABS  2,860.00   +53.06% Strong Bullish  6064017
+  FORCEMOT 26,320.00   +50.83% Strong Bullish   173329
+  DIVISLAB 12,924.00   +39.72% Strong Bullish   616700
+ KOTAKBANK    514.25   +22.11% Strong Bullish 15740445
+BANKBARODA    290.30   +20.74% Strong Bullish 14377343
+    BIOCON    432.20    +7.51% Strong Bullish  6302573
+BHARTIARTL  1,990.00    +6.47% Strong Bullish  7533748
+      SBIN  1,086.20    +6.14% Strong Bullish 11883244
+      NHPC     77.10    +0.85% Strong Bullish 10535988
 =========================================================================================
