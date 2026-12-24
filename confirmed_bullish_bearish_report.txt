@@ -1,6 +1,6 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-23 18:05:08
+ Generated on: 2026-12-24 17:53:20
 =========================================
 
     symbol confirmed_trend
@@ -17,33 +17,32 @@ BANKBARODA  Strong Bullish
 AUROPHARMA  Strong Bullish
    DRREDDY  Strong Bullish
     MARICO  Strong Bullish
-   COFORGE  Strong Bullish
-       ITC  Strong Bullish
  ICICIBANK  Strong Bullish
+       ITC  Strong Bullish
 TATACONSUM  Strong Bullish
  SUNPHARMA  Strong Bullish
+   COFORGE  Strong Bullish
      CIPLA  Strong Bullish
-HINDUNILVR  Strong Bullish
  MAXHEALTH  Strong Bullish
-       M&M  Strong Bullish
   AXISBANK  Strong Bullish
-PERSISTENT  Strong Bullish
   HDFCLIFE  Strong Bullish
- EICHERMOT  Strong Bullish
-    360ONE  Strong Bullish
+       M&M  Strong Bullish
+ HINDPETRO  Strong Bullish
 APOLLOHOSP  Strong Bullish
+ EICHERMOT  Strong Bullish
+HINDUNILVR  Strong Bullish
+       TCS  Strong Bullish
+    360ONE  Strong Bullish
+      SBIN  Strong Bullish
+PERSISTENT  Strong Bullish
    HCLTECH  Strong Bullish
     INDIGO  Strong Bullish
-       TCS  Strong Bullish
- HINDPETRO  Strong Bullish
-      SBIN  Strong Bullish
-BHARTIARTL  Strong Bullish
-     WIPRO  Strong Bullish
-    BIOCON  Strong Bullish
-TORNTPHARM  Strong Bullish
       BHEL  Strong Bullish
+TORNTPHARM  Strong Bullish
+    BIOCON  Strong Bullish
+BHARTIARTL  Strong Bullish
     MARUTI  Strong Bullish
 BAJFINANCE  Strong Bullish
+INDUSINDBK  Strong Bullish
   TVSMOTOR  Strong Bullish
-      NHPC  Strong Bullish
 =========================================

@@ -1,18 +1,11 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-23 18:05:08
+ Generated on: 2026-12-24 17:53:20
 =========================================================================================
 
-    symbol     close return_3m          trend   volume
-LAURUSLABS  2,881.30   +54.20% Strong Bullish  2693322
-  FORCEMOT 26,720.00   +53.12% Strong Bullish   149375
- KOTAKBANK    510.60   +21.24% Strong Bullish 18588867
-AUROPHARMA  1,938.00   +18.37% Strong Bullish  1326550
-   DRREDDY  1,345.00   +16.45% Strong Bullish  2926042
-     CIPLA  1,564.50   +12.17% Strong Bullish  2483057
- MAXHEALTH  1,109.00   +11.47% Strong Bullish  3112245
-    360ONE  1,262.00    +9.26% Strong Bullish   909547
-APOLLOHOSP  9,484.50    +9.12% Strong Bullish   425399
-    INDIGO  5,412.50    +8.68% Strong Bullish  2325507
-    MARUTI 13,450.00    +4.61% Strong Bullish   523808
+    symbol    close return_3m          trend  volume
+ MAXHEALTH 1,095.20   +10.08% Strong Bullish 2213213
+    INDIGO 5,300.00    +6.43% Strong Bullish 1475005
+BHARTIARTL 1,940.00    +3.80% Strong Bullish 6686330
+INDUSINDBK 1,015.20    +1.04% Strong Bullish 4649702
 =========================================================================================
