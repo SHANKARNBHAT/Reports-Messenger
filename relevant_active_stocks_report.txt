@@ -1,11 +1,11 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-24 17:53:20
+ Generated on: 2026-12-25 17:54:09
 =========================================================================================
 
     symbol    close return_3m          trend  volume
- MAXHEALTH 1,095.20   +10.08% Strong Bullish 2213213
-    INDIGO 5,300.00    +6.43% Strong Bullish 1475005
-BHARTIARTL 1,940.00    +3.80% Strong Bullish 6686330
-INDUSINDBK 1,015.20    +1.04% Strong Bullish 4649702
+ MAXHEALTH 1,095.20   +10.08% Strong Bullish 2168039
+    INDIGO 5,300.00    +6.43% Strong Bullish 1467410
+BHARTIARTL 1,940.00    +3.80% Strong Bullish 6523761
+INDUSINDBK 1,015.20    +1.04% Strong Bullish 4624480
 =========================================================================================
