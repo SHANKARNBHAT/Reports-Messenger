@@ -1,6 +1,6 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-28 21:39:29
+ Generated on: 2026-12-29 19:00:41
 =========================================
 
     symbol confirmed_trend
@@ -8,42 +8,44 @@ LAURUSLABS  Strong Bullish
   FORCEMOT  Strong Bullish
   DIVISLAB  Strong Bullish
 MOTILALOFS  Strong Bullish
+  INDHOTEL  Strong Bullish
+       PNB  Strong Bullish
   HDFCBANK  Strong Bullish
 BANKBARODA  Strong Bullish
-       PNB  Strong Bullish
-  INDHOTEL  Strong Bullish
  KOTAKBANK  Strong Bullish
-       MCX  Strong Bullish
-AUROPHARMA  Strong Bullish
    DRREDDY  Strong Bullish
+AUROPHARMA  Strong Bullish
+       MCX  Strong Bullish
     MARICO  Strong Bullish
  ICICIBANK  Strong Bullish
-TATACONSUM  Strong Bullish
-       ITC  Strong Bullish
-  AXISBANK  Strong Bullish
    COFORGE  Strong Bullish
- SUNPHARMA  Strong Bullish
  MAXHEALTH  Strong Bullish
- HINDPETRO  Strong Bullish
+       ITC  Strong Bullish
+ SUNPHARMA  Strong Bullish
+  AXISBANK  Strong Bullish
+TATACONSUM  Strong Bullish
   HDFCLIFE  Strong Bullish
-     CIPLA  Strong Bullish
-APOLLOHOSP  Strong Bullish
+ HINDPETRO  Strong Bullish
  EICHERMOT  Strong Bullish
-       M&M  Strong Bullish
+     CIPLA  Strong Bullish
 HINDUNILVR  Strong Bullish
+APOLLOHOSP  Strong Bullish
+       M&M  Strong Bullish
       SBIN  Strong Bullish
+    360ONE  Strong Bullish
 PERSISTENT  Strong Bullish
+    BIOCON  Strong Bullish
        TCS  Strong Bullish
       BHEL  Strong Bullish
-    INDIGO  Strong Bullish
    HCLTECH  Strong Bullish
-    BIOCON  Strong Bullish
-    360ONE  Strong Bullish
+    INDIGO  Strong Bullish
 BHARTIARTL  Strong Bullish
-INDUSINDBK  Strong Bullish
-    MARUTI  Strong Bullish
 TORNTPHARM  Strong Bullish
+INDUSINDBK  Strong Bullish
 BAJFINANCE  Strong Bullish
- DELHIVERY  Strong Bullish
+    MARUTI  Strong Bullish
+      NHPC  Strong Bullish
   TVSMOTOR  Strong Bullish
+ DELHIVERY  Strong Bullish
+    FORTIS  Strong Bullish
 =========================================
