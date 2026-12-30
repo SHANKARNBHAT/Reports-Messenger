@@ -1,9 +1,21 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-29 19:00:41
+ Generated on: 2026-12-30 18:39:49
 =========================================================================================
 
- symbol    close return_3m          trend   volume
-DRREDDY 1,358.50   +17.47% Strong Bullish  6264059
-    ITC   297.20   +11.60% Strong Bullish 30423744
+    symbol     close return_3m          trend   volume
+  DIVISLAB 13,253.00   +43.74% Strong Bullish   811906
+MOTILALOFS  1,325.00   +30.21% Strong Bullish  1388291
+  INDHOTEL    911.00   +25.19% Strong Bullish  3085258
+  HDFCBANK    850.75   +21.40% Strong Bullish 23532295
+   DRREDDY  1,358.00   +17.42% Strong Bullish  4006763
+ SUNPHARMA  2,167.50   +12.21% Strong Bullish  2864364
+ HINDPETRO    394.40    +9.86% Strong Bullish  3978548
+    360ONE  1,295.00    +9.62% Strong Bullish   956728
+TATACONSUM  1,095.80    +8.28% Strong Bullish  4258752
+     CIPLA  1,513.00    +7.09% Strong Bullish  2127813
+      BHEL    454.00    +6.20% Strong Bullish  7912524
+    INDIGO  5,300.00    +5.58% Strong Bullish  1135573
+TORNTPHARM  5,150.00    +2.75% Strong Bullish   484337
+    FORTIS    920.95    +0.65% Strong Bullish  2115351
 =========================================================================================
