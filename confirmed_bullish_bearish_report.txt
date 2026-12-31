@@ -1,49 +1,47 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-30 18:39:49
+ Generated on: 2026-12-31 18:56:25
 =========================================
 
     symbol confirmed_trend
-LAURUSLABS  Strong Bullish
   FORCEMOT  Strong Bullish
   DIVISLAB  Strong Bullish
+LAURUSLABS  Strong Bullish
 MOTILALOFS  Strong Bullish
   INDHOTEL  Strong Bullish
- KOTAKBANK  Strong Bullish
        PNB  Strong Bullish
-  HDFCBANK  Strong Bullish
 BANKBARODA  Strong Bullish
+ KOTAKBANK  Strong Bullish
+  HDFCBANK  Strong Bullish
 AUROPHARMA  Strong Bullish
+   COFORGE  Strong Bullish
        MCX  Strong Bullish
    DRREDDY  Strong Bullish
-   COFORGE  Strong Bullish
- ICICIBANK  Strong Bullish
-    MARICO  Strong Bullish
  SUNPHARMA  Strong Bullish
-       ITC  Strong Bullish
- MAXHEALTH  Strong Bullish
-  AXISBANK  Strong Bullish
-   ICICIGI  Strong Bullish
-  HDFCLIFE  Strong Bullish
- HINDPETRO  Strong Bullish
-    360ONE  Strong Bullish
- EICHERMOT  Strong Bullish
-HINDUNILVR  Strong Bullish
-APOLLOHOSP  Strong Bullish
-       M&M  Strong Bullish
-TATACONSUM  Strong Bullish
+ ICICIBANK  Strong Bullish
     BIOCON  Strong Bullish
+    MARICO  Strong Bullish
+  AXISBANK  Strong Bullish
+ MAXHEALTH  Strong Bullish
+       ITC  Strong Bullish
+ HINDPETRO  Strong Bullish
+  HDFCLIFE  Strong Bullish
+ EICHERMOT  Strong Bullish
 PERSISTENT  Strong Bullish
+APOLLOHOSP  Strong Bullish
      CIPLA  Strong Bullish
-      SBIN  Strong Bullish
-      BHEL  Strong Bullish
-       TCS  Strong Bullish
+    360ONE  Strong Bullish
     INDIGO  Strong Bullish
-   HCLTECH  Strong Bullish
+       M&M  Strong Bullish
+HINDUNILVR  Strong Bullish
+     WIPRO  Strong Bullish
 BAJFINANCE  Strong Bullish
-TORNTPHARM  Strong Bullish
-  TVSMOTOR  Strong Bullish
- DELHIVERY  Strong Bullish
+      SBIN  Strong Bullish
+   HCLTECH  Strong Bullish
 INDUSINDBK  Strong Bullish
-    FORTIS  Strong Bullish
+       TCS  Strong Bullish
+      NHPC  Strong Bullish
+  TVSMOTOR  Strong Bullish
+TORNTPHARM  Strong Bullish
+ DELHIVERY  Strong Bullish
 =========================================
