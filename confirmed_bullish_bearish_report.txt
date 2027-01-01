@@ -1,47 +1,47 @@
 =========================================
  STRONG BULLISH & BEARISH STOCKS (3M+)
- Generated on: 2026-12-31 18:56:25
+ Generated on: 2027-01-01 18:58:35
 =========================================
 
     symbol confirmed_trend
   FORCEMOT  Strong Bullish
-  DIVISLAB  Strong Bullish
 LAURUSLABS  Strong Bullish
+  DIVISLAB  Strong Bullish
 MOTILALOFS  Strong Bullish
   INDHOTEL  Strong Bullish
-       PNB  Strong Bullish
-BANKBARODA  Strong Bullish
  KOTAKBANK  Strong Bullish
+       PNB  Strong Bullish
   HDFCBANK  Strong Bullish
+BANKBARODA  Strong Bullish
+       MCX  Strong Bullish
 AUROPHARMA  Strong Bullish
    COFORGE  Strong Bullish
-       MCX  Strong Bullish
    DRREDDY  Strong Bullish
- SUNPHARMA  Strong Bullish
- ICICIBANK  Strong Bullish
-    BIOCON  Strong Bullish
     MARICO  Strong Bullish
-  AXISBANK  Strong Bullish
+ ICICIBANK  Strong Bullish
+   ICICIGI  Strong Bullish
  MAXHEALTH  Strong Bullish
+  AXISBANK  Strong Bullish
        ITC  Strong Bullish
- HINDPETRO  Strong Bullish
-  HDFCLIFE  Strong Bullish
- EICHERMOT  Strong Bullish
-PERSISTENT  Strong Bullish
+ SUNPHARMA  Strong Bullish
 APOLLOHOSP  Strong Bullish
-     CIPLA  Strong Bullish
-    360ONE  Strong Bullish
-    INDIGO  Strong Bullish
+ HINDPETRO  Strong Bullish
+ EICHERMOT  Strong Bullish
+  HDFCLIFE  Strong Bullish
        M&M  Strong Bullish
-HINDUNILVR  Strong Bullish
-     WIPRO  Strong Bullish
-BAJFINANCE  Strong Bullish
-      SBIN  Strong Bullish
-   HCLTECH  Strong Bullish
-INDUSINDBK  Strong Bullish
+    360ONE  Strong Bullish
        TCS  Strong Bullish
-      NHPC  Strong Bullish
-  TVSMOTOR  Strong Bullish
+PERSISTENT  Strong Bullish
+   HCLTECH  Strong Bullish
+    BIOCON  Strong Bullish
+HINDUNILVR  Strong Bullish
+    INDIGO  Strong Bullish
+     CIPLA  Strong Bullish
+      SBIN  Strong Bullish
+BAJFINANCE  Strong Bullish
+      BHEL  Strong Bullish
 TORNTPHARM  Strong Bullish
+INDUSINDBK  Strong Bullish
+      NHPC  Strong Bullish
  DELHIVERY  Strong Bullish
 =========================================

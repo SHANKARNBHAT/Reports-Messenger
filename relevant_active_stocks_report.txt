@@ -1,30 +1,16 @@
 =========================================================================================
  🎯 RELEVANT ACTIVE STOCKS (INTERSECTION OF ACTIVE & STRONG TRENDS)
- Generated on: 2026-12-31 18:56:25
+ Generated on: 2027-01-01 18:58:35
 =========================================================================================
 
-    symbol     close return_3m          trend   volume
-  DIVISLAB 13,290.00   +44.14% Strong Bullish  2240463
-LAURUSLABS  2,631.30   +41.16% Strong Bullish  8152688
-MOTILALOFS  1,325.00   +30.21% Strong Bullish  2438422
-  INDHOTEL    907.00   +24.64% Strong Bullish 15697037
-       PNB    144.30   +23.33% Strong Bullish 33216296
- KOTAKBANK    506.30   +19.55% Strong Bullish 24344069
-  HDFCBANK    831.80   +18.69% Strong Bullish 23825125
-AUROPHARMA  1,948.00   +18.19% Strong Bullish  3783373
-   COFORGE  2,291.00   +16.55% Strong Bullish  3183201
-       MCX  3,809.80   +15.94% Strong Bullish  2828626
- SUNPHARMA  2,206.20   +14.21% Strong Bullish  4270122
-    BIOCON    448.40   +11.82% Strong Bullish  9074083
-    MARICO    926.10   +11.67% Strong Bullish  3034778
- MAXHEALTH  1,102.10   +10.88% Strong Bullish  2825076
- HINDPETRO    394.95   +10.01% Strong Bullish  4556460
-PERSISTENT  6,139.00    +7.89% Strong Bullish   899789
-    360ONE  1,264.00    +7.00% Strong Bullish  1271562
-    INDIGO  5,363.00    +6.83% Strong Bullish   983624
-BAJFINANCE  1,115.40    +5.64% Strong Bullish 13394283
-INDUSINDBK  1,020.00    +4.29% Strong Bullish  3243124
-      NHPC     78.53    +3.81% Strong Bullish 10203706
-  TVSMOTOR  4,349.00    +3.55% Strong Bullish  1794590
-TORNTPHARM  5,187.50    +3.50% Strong Bullish   452432
+   symbol     close return_3m          trend   volume
+ DIVISLAB 13,080.00   +41.87% Strong Bullish   618927
+ INDHOTEL    925.30   +27.15% Strong Bullish  3757695
+KOTAKBANK    521.70   +23.19% Strong Bullish 15217085
+  DRREDDY  1,314.80   +13.69% Strong Bullish  3057394
+ICICIBANK  1,623.80   +12.92% Strong Bullish 10380805
+  ICICIGI  1,733.30   +12.77% Strong Bullish  1315563
+EICHERMOT  8,485.50   +10.04% Strong Bullish   389969
+   BIOCON    431.10    +7.51% Strong Bullish  5785040
+     BHEL    443.25    +3.68% Strong Bullish  9638620
 =========================================================================================
